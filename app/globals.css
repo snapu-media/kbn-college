@@ -8,6 +8,7 @@
 
   /* KBN palette — deep heritage navy + temple gold */
   --font-anton: var(--font-anton-face), Impact, "Arial Narrow Bold", sans-serif;
+  --font-editorial: var(--font-serif-face), Georgia, serif;
   --font-mono: var(--font-jb), ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --color-ink: #070b1f;
