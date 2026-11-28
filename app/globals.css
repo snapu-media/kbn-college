@@ -2,13 +2,17 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* page-scoped fonts: inline so the var resolves on the element that carries the font class */
+@theme inline {
+  --font-anton: var(--font-anton-face), Impact, "Arial Narrow Bold", sans-serif;
+  --font-editorial: var(--font-serif-face), Georgia, serif;
+}
+
 @theme {
   --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
 
   /* KBN palette — deep heritage navy + temple gold */
-  --font-anton: var(--font-anton-face), Impact, "Arial Narrow Bold", sans-serif;
-  --font-editorial: var(--font-serif-face), Georgia, serif;
   --font-mono: var(--font-jb), ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --color-ink: #070b1f;
